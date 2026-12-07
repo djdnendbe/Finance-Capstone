@@ -1,16 +1,14 @@
-"""ISM2411 Capstone - Small-Business Loan Portfolio Analysis
+ISM2411 Capstone - Small-Business Loan Portfolio Analysis
 
-Author: [Add your name]
-Date: [Add submission date]
+Author: Tyler Adams
+Date: December 6th, 2026
 
 Business Questions:
   1. Which industries have the highest recorded default shares?
   2. How does recorded default share vary across credit-score bands?
   3. How do reported profits and losses differ by loan status?
 
-AI Disclosure: AI assistance was used to plan the questions, draft and revise
-the code, and prepare report wording. The student should review the code and
-results, verify them against the data, and be able to explain each step.
+AI Disclosure: AI assistance was used to draw the graphs and suggestions on how to format this report.
 """
 
 # Raw inspection notes recorded before cleaning capstone_finance.csv:
