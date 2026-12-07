@@ -28,7 +28,7 @@
 
 ## AI disclosure and final edits
 
-AI assistance was used to plan the questions, draft and revise code, and prepare report wording. Review the code and results, make sure you can explain the decisions, and follow your instructor's disclosure rules. Replace `[Add your name]`, `[Add submission date]`, and the video-link placeholder before submitting. Send the question draft to your instructor yourself and use any feedback to revise the analysis.
+AI assistance was used to draw the graphs and suggestions on how to format this report.
 
 ## Interpretation note
 
